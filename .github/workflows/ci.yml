@@ -17,7 +17,7 @@ jobs:
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: taiki-e/install-action@v2
+      - uses: taiki-e/install-action@v2.85.5
         with:
           tool: typos
       - name: Run typos
@@ -30,7 +30,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: dtolnay/rust-toolchain@stable
-      - uses: taiki-e/install-action@v2
+      - uses: taiki-e/install-action@v2.85.5
         with:
           tool: taplo-cli
       - name: taplo fmt --check
@@ -72,7 +72,7 @@ jobs:
           shared-key: "wdk-safe-clippy"
       - name: cargo clippy — workspace
         run: cargo clippy --all-targets --all-features -- -D warnings
-      - uses: taiki-e/install-action@v2
+      - uses: taiki-e/install-action@v2.85.5
         with:
           tool: cargo-machete
       - name: cargo machete — unused deps
